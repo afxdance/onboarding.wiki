@@ -10,7 +10,7 @@ Mac setup
 - install rvm
 - install postgres
 - gem install bundler
-- brew install sublime (recommended) with tutorial!!! and set as default editor
+- brew install sublime (recommended) with tutorial!!! and set as default editor (EDITOR and GIT_EDITOR)
 - Set up directory structure (recommended)
 - SSH keys (recommended)
 
