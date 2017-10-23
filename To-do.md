@@ -40,6 +40,7 @@ tips
 - sublime commands
 - tabs, spaces, line wraps
 - markdown tables and sublime table-editor
+- gitup for mac
 
 auditions-app
 - link to SetupPerRepo.md
