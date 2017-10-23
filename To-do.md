@@ -24,6 +24,7 @@ Windows setup
 - sublime (recommended)
 - Set up directory structure (recommended)
 - SSH keys (recommended)
+- check github commit email
 
 SetupPerRepo.md
 per-repo instructions
